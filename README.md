@@ -56,3 +56,5 @@ python predict.py --adapter none --few --input data/dev.jsonl --output three.jso
 ```
 
 Для Hub передайте идентификатор вместо adapter и разместите hw03.json рядом с adapter_config.json. Данные, runs и веса базовой модели не публикуются.
+
+Работа выполнена с использованием Codex (модель GPT-6.3 Astra)
