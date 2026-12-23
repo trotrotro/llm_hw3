@@ -1,8 +1,7 @@
 # HW03 · Qwen3.5-0.8B
 
-ФИО — [заполнить]  
-Группа — [заполнить]  
-Адаптер — [ссылка на релиз с adapter.zip]
+Толченицына Елизавета, М05-512д
+Адаптер — [скачать](https://github.com/trotrotro/llm_hw3/releases/download/v1.0/adapter.zip)
 
 ## Итоговая модель
 
